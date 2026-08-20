@@ -109,7 +109,7 @@ function App() {
     await recordEvent({clickNumber: next, eventType: next === 2 ? "app-completed" : "click"});
     setSuccessCount(c => c + 1);
     setClicks(next);
-    setToast({message: "you click two times yay 🎉", detail: `${current} • success click ${next}/2`});
+    setToast({message: "Turn the Vpn off and install the next App", detail: `${current} • success click ${next}/2`});
     setTimeout(() => setToast(null), 1500);
 
     if (next === 2) {
